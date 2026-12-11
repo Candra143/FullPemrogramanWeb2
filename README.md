@@ -24,8 +24,7 @@ Kalau mau ngoprek, ini file-file yang paling sering saya sentuh:
 Kalau mau coba di lokal, ikuti langkah berikut:
 1. Clone repo-nya:
    bash
-   git clone (https://github.com/Candra143/Laravel-Pemrograman-Web-2)
-   cd Laravel_Project_Ilham
+   git clone (https://github.com/Candra143
    
 
 2. Install dependency:
